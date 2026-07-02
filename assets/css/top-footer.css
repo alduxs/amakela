@@ -1,0 +1,258 @@
+* {
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+  }
+    
+body,html{
+	font-family: 'Red Hat Display', sans-serif;
+	font-weight: 400;
+	font-size: 16px;
+	color: #6e1f12;
+	position: relative;
+	background-color: #FFF;
+}
+html{
+	height: 100%;
+	width: 100%;
+}
+body,html,p,h1{
+	margin: 0;
+	padding: 0;
+}
+
+
+/* Top */
+
+
+.top2{
+	padding: 18px 25px;
+	position: fixed;
+	top: 0px;
+	left: 0px;
+	width: 100%;
+	z-index: 700;
+	background-color: #e9dfd4;
+}
+.mail-top2{
+	width: 100%;
+	height: 100%;
+	justify-content: end;
+	display: flex;
+	/*align-items: center;
+	padding-top: 24px;*/
+}
+.mail-top2 a{
+	color: #b15d42;
+}
+.menu-hamb2{
+	width: 100%;
+	height: 100%;
+	/*justify-content: start;
+	display: flex;
+	align-items: center;*/
+	color: #fff;
+	cursor: pointer;
+	/*padding-top: 25px;*/
+}
+/* Fin Top */
+
+
+/* FOOTER */
+footer{
+	width: 100%;
+	position: relative;
+	display: flex;
+	flex-flow: column;
+	overflow: hidden;
+	background-color: #702112;
+	align-items: flex-end;
+	padding: 100px 0px;
+	color: #fff;
+	background-image: url("../images/degradado-footer.png");
+	background-position: center top;
+	background-repeat: repeat-x;
+}
+footer .footer{
+	display: flex;
+	flex-flow: column;
+	margin-bottom: 30px;
+	text-align: start;
+	margin-top: 30px;
+}
+footer .footer a{
+	color: #fff;
+	text-decoration: none;
+}
+footer .footer a:hover{
+	text-decoration: none;
+}
+footer .mensaje{
+	font-size: 2.8rem;
+	color: #fff;
+	font-weight: 700;
+	font-family: 'Libre Baskerville', serif;
+	line-height: 1.2;
+	text-align: start;
+	margin-bottom: 30px;
+}
+.colorfooter{
+	color: #b15e42;
+	margin-bottom: 60px;
+}
+.redes{
+	margin-top: 30px;
+}
+.redes a{
+	margin-right: 25px;
+}
+.redes a:last-child{
+	margin-right: 0px;
+}
+.logo-footer{
+	text-align: center;
+}
+
+
+/* PRELOADER */
+#html5Loader{
+	top:0;
+	left:0;
+	background-color:rgba(255,255,255,1);
+	position:fixed;
+	z-index: 15000;
+	width: 100%;
+	height: 100%;
+}
+#html5Loader .loader{
+	position:absolute;
+	z-index: 15100;
+	width: 130px;
+	height: 300px;
+	background-color: #FFF;
+	top:50%;
+	left: 50%;
+	margin-left: -65px;
+	margin-top: -150px;
+}
+#html5Loader .cargador{
+	position:absolute;
+	z-index: 15100;
+	width: 130px;
+	height: 200px;
+	top:0px;
+	left: 0;
+	opacity: 0.7;
+  filter: alpha(opacity=70); /* For IE8 and earlier */
+}
+#html5Loader .cargador .texto-carga{
+	margin-top: 15px;
+	width: 150px;
+	height: 50px;
+	float:left;
+	text-align: center;
+	color: #000;
+	position: absolute;
+	bottom: 0px;
+}
+.logo-carga1{
+	width: 130px;
+	height: 130px;
+	background-image: url("../images/preload01.png");
+	background-repeat: no-repeat;
+	background-position: center;
+	position: absolute;
+}
+.logo-carga2{
+	width: 130px;
+	height: 130px;
+	background-image: url("../images/preload02.png");
+	background-repeat: no-repeat;
+	background-position: center;
+	position: absolute;
+	opacity: 0;
+}
+#html5Loader .cargador .spinner{
+	width: 50px;
+	height: 50px;
+	float:left;
+	margin-left: 125px;
+}
+#html5Loader .fallback {
+	top:50%;
+	position:absolute;
+	text-align:center;
+	width:100%;
+	color:white;
+	vertical-align: middle;
+	display: block;
+	font-style: normal;
+}
+/* TEMPORALES */
+.imag1,.imag2{
+	width: 100%;
+	height: 500px;
+}
+.logoath{
+	margin-bottom: 30px;
+}
+
+.mapa{
+	padding: 0px 30px;
+}
+.federesponsive{
+	display: block;
+	margin-top: 25px;
+}
+.fedenoresponsive{
+	display: none;
+}
+@media (min-width: 480px) {
+	
+}
+@media (min-width: 576px) {
+	.menu-full{
+		display: block;
+	}
+	.menu-full ul li a{
+		font-size: 0.8rem;
+	}
+	
+	
+}
+@media (min-width: 768px) {
+	.top2{
+		padding: 18px 0px;
+	}
+
+}
+@media (min-width: 992px) {
+	
+	
+	footer .mensaje{
+		text-align: start;
+		margin-bottom: 0px
+	}
+	footer .footer{
+		margin-bottom: 0px;
+		text-align: start;
+		margin-top: 0px;
+	}
+	.redes{
+		margin-top: auto;
+	}
+}
+@media (min-width: 1200px) {
+	
+}
+@media (min-width: 1500px) {
+	
+	.fondo-claro{
+		background-position: center 170px;
+	}
+	.padding-left{
+		padding-left: 63px;
+	}
+	.mapa{
+		padding: 0px 0px;
+	}
+}

@@ -1,0 +1,23 @@
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:CDN-LOOP} !cloudflare
+RewriteCond %{REQUEST_URI} !^/.well-known/acme-challenge/
+RewriteCond %{HTTP_HOST} ^(www\.)?amakelalodge\.com
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L,QSA]
+
+RewriteCond %{HTTP_HOST} ^www.amakelalodge.com$ [NC]
+RewriteRule ^(.*)$ "https://amakelalodge.com/$1" [R=301,L]
+
+#RewriteCond %{HTTP_HOST} ^amakelalodge.com$ [NC]
+#RewriteRule ^(.*)$ "https://amakelalodge.com/$1" [R=301,L]
+
+#------------------------------------------------------
+
+Rewriterule ^/?$ index.php [QSA,L]
+
+#--------------------------------------
+Rewriterule ^lodge?$ lodge.php [QSA,L]
+Rewriterule ^small-game?$ small-game.php [QSA,L]
+Rewriterule ^big-game?$  big-game.php [QSA,L]
+Rewriterule ^hunting?$  hunting.php [QSA,L]
+Rewriterule ^contact?$  contacto.php [QSA,L]

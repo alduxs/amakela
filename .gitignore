@@ -1,0 +1,13 @@
+
+# Ignora todo lo de la carpeta images, excepto el archivo fotos/.gitingnore
+assets/slides/*
+!assets/slides/.gitignore
+
+assets/video/*
+!assets/video/.gitignore
+
+assets/images/*
+!assets/images/.gitignore
+
+assets/fontawesome/*
+!assets/fontawesome/.gitignore

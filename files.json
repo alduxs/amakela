@@ -1,0 +1,293 @@
+{
+  "files": [{
+    "source": "assets/images/amk-auto.png",
+    "type": "IMAGE",
+    "size": 4.096
+  }, {
+    "source": "assets/images/amk-avion.png",
+    "type": "IMAGE",
+    "size": 4.096
+  }, {
+    "source": "assets/images/amk-flecha.png",
+    "type": "IMAGE",
+    "size": 2.213
+  }, {
+    "source": "assets/images/amk-flecha2.png",
+    "type": "IMAGE",
+    "size": 2.192
+  }, {
+    "source": "assets/images/amk-flecha-l.png",
+    "type": "IMAGE",
+    "size": 2.684
+  }, {
+    "source": "assets/images/amk-loge-1.jpg",
+    "type": "IMAGE",
+    "size": 478.232
+  }, {
+    "source": "assets/images/amk-loge-2.jpg",
+    "type": "IMAGE",
+    "size": 269.454
+  }, {
+    "source": "assets/images/amk-map.png",
+    "type": "IMAGE",
+    "size": 1.936
+  },{
+    "source": "assets/images/amk-map-hru.png",
+    "type": "IMAGE",
+    "size": 142.974
+  }, {
+    
+    "source": "assets/images/cocinero.jpg",
+    "type": "IMAGE",
+    "size": 424.934
+  }, {
+    "source": "assets/images/degradado-footer.png",
+    "type": "IMAGE",
+    "size": 1.041
+  }, {
+    "source": "assets/images/divisor-menu.jpg",
+    "type": "IMAGE",
+    "size": 11.322
+  }, {
+    "source": "assets/images/fondo-chef.jpg",
+    "type": "IMAGE",
+    "size": 4.346
+  }, {
+    "source": "assets/images/fondo-claro.jpg",
+    "type": "IMAGE",
+    "size": 4.324
+  }, {
+    "source": "assets/images/foto-ath.jpg",
+    "type": "IMAGE",
+    "size": 90.407
+  }, {
+    "source": "assets/images/icomo-gorro.png",
+    "type": "IMAGE",
+    "size": 3.061
+  }, {
+    "source": "assets/images/icono-sobre.png",
+    "type": "IMAGE",
+    "size": 1.706
+  }, {
+    "source": "assets/images/icono-sobre2.png",
+    "type": "IMAGE",
+    "size": 1.997
+  }, {
+    "source": "assets/images/icono-sobre2-s.png",
+    "type": "IMAGE",
+    "size": 7.178
+  }, {
+    "source": "assets/images/icono-sobre-s.png",
+    "type": "IMAGE",
+    "size": 8.845
+  },{
+    "source": "assets/images/icono-tres-lineas.png",
+    "type": "IMAGE",
+    "size": 1.147
+  },{
+    "source": "assets/images/icono-tres-lineas2.png",
+    "type": "IMAGE",
+    "size": 1.345
+  }, {
+    "source": "assets/images/icono-tres-lineas2-s.png",
+    "type": "IMAGE",
+    "size": 7.586
+  },{
+    "source": "assets/images/icono-tres-lineas-s.png",
+    "type": "IMAGE",
+    "size": 6.205
+  },{
+    "source": "assets/images/icono-whatsapp.png",
+    "type": "IMAGE",
+    "size": 4.145
+  },{
+    "source": "assets/images/imagentop1.jpg",
+    "type": "IMAGE",
+    "size": 817.112
+  },{
+    "source": "assets/images/imagentop2.jpg",
+    "type": "IMAGE",
+    "size": 571.949
+  },{
+    "source": "assets/images/img-big-game.jpg",
+    "type": "IMAGE",
+    "size": 370.736
+  },{
+    "source": "assets/images/img-concierge.jpg",
+    "type": "IMAGE",
+    "size": 1782.414
+  },{
+    "source": "assets/images/img-small-game.jpg",
+    "type": "IMAGE",
+    "size": 444.302
+  },{
+    "source": "assets/images/img-the-lodge.jpg",
+    "type": "IMAGE",
+    "size": 1361.452
+  },{
+    "source": "assets/images/img-the-lodge2.jpg",
+    "type": "IMAGE",
+    "size": 553.073
+  },{
+    "source": "assets/images/linea-footer.png",
+    "type": "IMAGE",
+    "size": 940
+  },{
+    "source": "assets/images/linea-menu-resp.jpg",
+    "type": "IMAGE",
+    "size": 4.299
+  },{
+    "source": "assets/images/logo.png",
+    "type": "IMAGE",
+    "size": 10.499
+  },{
+    "source": "assets/images/logo-ath.png",
+    "type": "IMAGE",
+    "size": 7.989
+  },{
+    "source": "assets/images/logo-big.png",
+    "type": "IMAGE",
+    "size": 407.857
+  },{
+    "source": "assets/images/logo-blanco.png",
+    "type": "IMAGE",
+    "size": 7.106
+  },{
+    "source": "assets/images/logo-blanco.svg",
+    "type": "IMAGE",
+    "size": 6.044
+  },{
+    "source": "assets/images/logo-footer.png",
+    "type": "IMAGE",
+    "size": 6.908
+  },{
+    "source": "assets/images/logo-footer.svg",
+    "type": "IMAGE",
+    "size": 6.030
+  },{
+    "source": "assets/images/logo-fot.jpg",
+    "type": "IMAGE",
+    "size": 7.469
+  },{
+    "source": "assets/images/logo-reducido.png",
+    "type": "IMAGE",
+    "size": 3.408
+  },{
+    "source": "assets/images/logo-small-green.png",
+    "type": "IMAGE",
+    "size": 3.716
+  },{
+    "source": "assets/images/logo-small-green.svg",
+    "type": "IMAGE",
+    "size": 5.880
+  },{
+    "source": "assets/images/logo-small-white.svg",
+    "type": "IMAGE",
+    "size": 5.611
+  },{
+    "source": "assets/images/logo-texto.png",
+    "type": "IMAGE",
+    "size": 6.028
+  },{
+    "source": "assets/images/preload01.png",
+    "type": "IMAGE",
+    "size": 29.361
+  },{
+    "source": "assets/images/preload02.png",
+    "type": "IMAGE",
+    "size": 29.091
+  },{
+    "source": "assets/images/services.jpg",
+    "type": "IMAGE",
+    "size": 217.697
+  },{
+    "source": "assets/images/velo-calado.png",
+    "type": "IMAGE",
+    "size": 2287.881
+  },{
+    "source": "assets/images/big-game/cuernos.png",
+    "type": "IMAGE",
+    "size": 7.218
+  },{
+    "source": "assets/images/big-game/imag01.jpg",
+    "type": "IMAGE",
+    "size": 101.280
+  },{
+    "source": "assets/images/big-game/imag02.jpg",
+    "type": "IMAGE",
+    "size": 118.837
+  },{
+    "source": "assets/images/big-game/imag03.jpg",
+    "type": "IMAGE",
+    "size": 149899.881
+  },{
+    "source": "assets/images/big-game/imag04.jpg",
+    "type": "IMAGE",
+    "size": 207.532
+  },{
+    "source": "assets/images/small-game/paloma.png",
+    "type": "IMAGE",
+    "size": 3.967
+  },{
+    "source": "assets/images/small-game/linea.jpg",
+    "type": "IMAGE",
+    "size": 4.647
+  },{
+    "source": "assets/images/small-game/imag01.jpg",
+    "type": "IMAGE",
+    "size": 56.982
+  },{
+    "source": "assets/images/small-game/imag02.jpg",
+    "type": "IMAGE",
+    "size": 76.512
+  },{
+    "source": "assets/images/small-game/imag03.jpg",
+    "type": "IMAGE",
+    "size": 103.727
+  },{
+    "source": "assets/images/small-game/imag04.jpg",
+    "type": "IMAGE",
+    "size": 192.626
+  },{
+    "source": "assets/images/small-game/base-beige.jpg",
+    "type": "IMAGE",
+    "size": 4.300
+  },{
+    "source": "assets/images/slides/big-game.jpg",
+    "type": "IMAGE",
+    "size": 1129.528
+  },{
+    "source": "assets/images/slides/smal-game.jpg",
+    "type": "IMAGE",
+    "size": 488.954
+  },{
+    "source": "assets/images/slides/thelodge.jpg",
+    "type": "IMAGE",
+    "size": 1055.432
+  },{
+    "source": "assets/images/slides/hunting.jpg",
+    "type": "IMAGE",
+    "size": 740.806
+  },{
+    "source": "assets/images/slides/contacto.jpg",
+    "type": "IMAGE",
+    "size": 750.863
+  },{
+    "source": "assets/images/hunting/borde.jpg",
+    "type": "IMAGE",
+    "size": 4.313
+  },{
+    "source": "assets/images/hunting/imag01.jpg",
+    "type": "IMAGE",
+    "size": 75.399
+  },{
+    "source": "assets/images/contacto/imag01.jpg",
+    "type": "IMAGE",
+    "size": 153.624
+  },{
+    "source": "assets/images/contacto/logo-ath.png",
+    "type": "IMAGE",
+    "size": 12.288
+  }]
+
+}
