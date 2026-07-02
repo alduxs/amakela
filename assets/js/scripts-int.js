@@ -1,3 +1,15 @@
+const getEnvironment = () => {
+  const host = window.location.hostname;
+
+  if (host === 'localhost' || host === '127.0.0.1' || host === '192.168.100.106') {
+    return 'http://'+host+'/amakela';
+  } else {
+    return 'https://'+host;
+  }
+};
+
+const ENV = getEnvironment();
+
 $(document).ready(function () {
   var altomenuhab1 = 19;
   var altosobre1 = 21;
@@ -11,7 +23,8 @@ $(document).ready(function () {
 
 /* Preloader */
 $.html5Loader({
-  filesToLoad: "https://amakelalodge.com/files.json",
+  filesToLoad: ENV + "/files.json",
+  //filesToLoad: "https://amakelalodge.com/files.json",
   //filesToLoad: "http://localhost/amakela/files.json",
   //filesToLoad:'http://192.168.100.16/amakela/files.json',
   onComplete: function () {

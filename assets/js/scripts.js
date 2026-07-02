@@ -1,3 +1,15 @@
+const getEnvironment = () => {
+  const host = window.location.hostname;
+
+  if (host === 'localhost' || host === '127.0.0.1' || host === '192.168.100.106') {
+    return 'http://'+host+'/amakela';
+  } else {
+    return 'https://'+host;
+  }
+};
+
+const ENV = getEnvironment();
+
 $(document).ready(function () {
   // ESTABLEECE PADInG DE ICONOS
   var altologotexto = $(".logo-texto").height();
@@ -19,7 +31,8 @@ $(document).ready(function () {
 
 /* Preloader */
 $.html5Loader({
-  filesToLoad: "https://amakelalodge.com/files.json",
+  filesToLoad: ENV + "/files.json",
+  //filesToLoad: "https://amakelalodge.com/files.json",
   //filesToLoad: "http://localhost/amakela/files.json",
   //filesToLoad:'http://192.168.100.16/amakela/files.json',
   onComplete: function () {
@@ -28,9 +41,7 @@ $.html5Loader({
   onUpdate: function (percentage) {
     cadena = percentage + "%";
     valor = percentage / 100;
-    //$(".fill").css("width",cadena)
-    //$(".texto-carga").html(cadena);
-    //console.log(percentage );
+
     $(".logo-carga2").css("opacity", valor);
   },
 });
@@ -96,19 +107,6 @@ function resizeImage() {
         menu2 = 0;
       }
     });
-
- /* var tween1 = TweenMax.fromTo("#top2", 0.5, { top: -250 }, { top: 0 });
-
-  new ScrollMagic.Scene({ triggerElement: ".seccion2", duration: 200 })
-    .setTween(tween1)
-    //.addIndicators()
-    .addTo(controller)
-    .on("enter", function (e) {
-      if (menu1 == 1) {
-        $(".menursponsive1-cont").stop().slideUp();
-        menu1 = 0;
-      }
-    });*/
 
     
 

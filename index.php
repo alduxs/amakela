@@ -523,7 +523,7 @@ include_once("includes/constantes.inc.php");
   <script type="text/javascript" src="assets/js/plugins/debug.addIndicators.js"></script>
 
   <!-- Custom -->
-  <script src="assets/js/scripts.js?v=10"></script>
+  <script src="assets/js/scripts.js?v=11"></script>
 
   <script>
     var pesActiva = 0;
