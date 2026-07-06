@@ -52,6 +52,22 @@ include_once("includes/constantes.inc.php");
   <!-- Estilos Custom -->
   <link href="assets/css/estilos.css?v=7" rel="stylesheet">
 
+  <style>
+        .videocont1{
+            position: relative;
+            height: 100%;
+            overflow: hidden;
+        }
+         .videocont1 video{
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+    </style>
+
 </head>
 
 <body>
@@ -220,23 +236,29 @@ include_once("includes/constantes.inc.php");
 
     <div class="container-fluid p-0">
       <div class="row">
-        
-          <div class="col-md-8">
 
-            <div class="imag1">
+        <div class="col-md-8">
 
-            </div>
-
+          <div class="imag1" id="imag1">
 
           </div>
-          <div class="col-md-4">
 
+
+        </div>
+        <div class="col-md-4">
+
+          <div class="videocont1" id="videocont1">
+            <video autoplay="true" muted="true" loop="true" playsinline="" src="assets/video/atardecer.mp4"></video>
+          </div>
+
+          <!--
             <div class="imag2">
 
             </div>
+-->
 
 
-          </div>
+        </div>
 
       </div>
     </div>
@@ -409,7 +431,7 @@ include_once("includes/constantes.inc.php");
             </div>
             <div class="col-md-6">
               <p>ATH operates AMAKELA LODGE in Argentina.</p>
-              <p>Federico C. Clausen is the CEO & owner of Argentina Top Hunts with the know-how of over 17 years of experience leading teams in different hunting areas of Argentina.</p>
+              <p>Federico C. Clausen is the CEO & owner of Argentina Top Hunts with the know-how of over 20 years of experience leading teams in different hunting areas of Argentina.</p>
             </div>
           </div>
           <div class="row fondo-claro2 federesponsive">
@@ -425,7 +447,7 @@ include_once("includes/constantes.inc.php");
               <div class="link-iconno3"><a href="http://argentinatophunts.com/" target="_blank"> <img src="assets/images/amk-flecha.png" alt=""> MORE INFO</a></div>
             </div>
             <div class="col-md-6">
-              
+
             </div>
             <div class="col-md-6">
               <div class="link-iconno32"><a href="http://argentinatophunts.com/" target="_blank"> <img src="assets/images/amk-flecha.png" alt=""> MORE INFO</a></div>
@@ -565,6 +587,10 @@ include_once("includes/constantes.inc.php");
 
       })
 
+      /* VIDEOS */
+        let altoImag1 = $("#imag1").height();
+
+        $(".videocont1").height(altoImag1);
 
 
 

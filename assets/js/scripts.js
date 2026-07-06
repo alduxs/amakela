@@ -145,9 +145,9 @@ function resizeImage() {
   var altoimagen1 = $(".imag1").height();
   var propimagen1 = anchoimagen1 / altoimagen1;
 
-  var anchoimagen2 = $(".imag2").width();
-  var altoimagen2 = $(".imag2").height();
-  var propimagen2 = anchoimagen2 / altoimagen2;
+  //var anchoimagen2 = $(".imag2").width();
+  //var altoimagen2 = $(".imag2").height();
+  //var propimagen2 = anchoimagen2 / altoimagen2;
 
   if (propimagen1 >= 1.99) {
     $(".imag1").addClass("imag12-h");
@@ -155,11 +155,12 @@ function resizeImage() {
     $(".imag1").addClass("imag12-v");
   }
 
+  /*
   if (propimagen2 >= 1.05) {
     $(".imag2").addClass("imag12-h");
   } else {
     $(".imag2").addClass("imag12-v");
-  }
+  }*/
 
   var scene = new ScrollMagic.Scene({
     triggerElement: ".seccion32",
@@ -175,14 +176,14 @@ function resizeImage() {
         $(".imag1").addClass("imag12-v-anim");
         estateseccionimag1 = 1;
       }
-
+/*
       if (estateseccionimag2 == 0 && propimagen2 >= 1.05) {
         $(".imag2").addClass("imag12-h-anim");
         estateseccionimag2 = 1;
       } else if (estateseccionimag2 == 0 && propimagen2 < 1.05) {
         $(".imag2").addClass("imag12-v-anim");
         estateseccionimag2 = 1;
-      }
+      }*/
     });
   // FIN ANIMIACION DOS FOTOS
 
@@ -224,7 +225,7 @@ function resizeImage() {
   } else {
     $(".img-smal-game").addClass("img-smal-game-v");
   }
-
+/*
   var scene = new ScrollMagic.Scene({
     triggerElement: ".seccion6",
     duration: 200,
@@ -239,7 +240,7 @@ function resizeImage() {
         $(".img-smal-game").addClass("img-smal-game-v-anim");
         estatesmallgame = 1;
       }
-    });
+    });*/
   //FIN ANIMACIÓN SMALL GAME
 
   //ANIMIACION BIG GAME

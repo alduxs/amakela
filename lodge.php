@@ -177,7 +177,7 @@ include_once("includes/constantes.inc.php");
 
                     <div class="line"></div>
 
-                    <p>Amakela Lodge features seven remarkably comfortable ensuite rooms perfectly suitable for groups as large as 12. All rooms are double and equipped with high-speed Internet access. The lodge houses a comfortable living room with a nearby bar, a recreation room and a large outdoor terrace dining room.</p>
+                    <p>Amakela Lodge features 10 remarkably comfortable ensuite rooms perfectly suitable for groups as large as 20. All rooms are double and equipped with high-speed Internet access. The lodge houses a comfortable living room with a nearby bar, a recreation room and a large outdoor terrace dining room.</p>
                     <p>After a long day of hunting, our guests can slow down with an exclusive massage or a swim in our outdoor pool and jacuzzi, or enjoy a relaxed evening at our recreation room, that includes a TV screen with sofas and a pool table.</p>
                     <p>In the evening, our guests can enjoy exquisite chef-prepared meals complimented by the finest Argentine wines. These gourmet meals are served in the cozy outdoor living room where the scenic Guasayan Hills and Santiago del Estero’s dry, vast plains tower in the background.</p>
                     <p>In addition, we have a paddle court and a driving range for golf practice.</p>
@@ -235,27 +235,30 @@ include_once("includes/constantes.inc.php");
                     <div class="linea"></div>
                     <p>You can expect a traditional and unforgettable Argentine gastronomic experience executed by our team of experienced cooks that specialize in preparing the hunting game, including traditional Argentinian flavors.</p>
                     <p>Our kitchen uses only fresh and local products, including fruit, vegetables, and meats. Combining these elements, we create delicious flavors and varied textures that harbor hidden stories and package traditions on each plate like our Argentinian asados and our famed beef. </p>
-
+                    <!--
                     <div class="nombre-chef noresp">
                         <div class="icono-chef"><img src="assets/images/icomo-gorro.png" alt=""> </div>
                         <div class="texto-chef">
                             <p>Our chefs are Nicolás<br>and Martin Altamirano</p>
                         </div>
                     </div>
+-->
 
                 </div>
 
                 <div class="col-lg-8">
-                    <img src="assets/images/cocinero.jpg" alt="" class="img-fluid">
+                    <img src="assets/images/cocinero2.jpg" alt="" class="img-fluid">
                 </div>
 
                 <div class="col-12 resp">
+                    <!--
                     <div class="nombre-chef nchef-sp">
                         <div class="icono-chef"><img src="assets/images/icomo-gorro.png" alt=""> </div>
                         <div class="texto-chef">
                             <p>Our chefs are Nicolás<br>and Martin Altamirano</p>
                         </div>
                     </div>
+-->
                 </div>
             </div>
 
