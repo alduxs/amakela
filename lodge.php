@@ -53,6 +53,23 @@ include_once("includes/constantes.inc.php");
     <link href="assets/css/top-footer.css?v=4" rel="stylesheet">
     <link href="assets/css/contenido-int.css?v=6" rel="stylesheet">
 
+    <style>
+        .videocont1{
+            position: relative;
+            height: 100%;
+            overflow: hidden;
+            width: 100%;
+        }
+         .videocont1 video{
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 120%;
+            height: auto;
+            object-fit: cover;
+        }
+    </style>
+
 </head>
 
 <body>
@@ -197,17 +214,22 @@ include_once("includes/constantes.inc.php");
 
                     <div class="col-md-8">
 
-                        <div class="imag1">
+                        <div class="imag1" id="imag1">
 
                         </div>
 
 
                     </div>
                     <div class="col-md-4">
+                        <div class="videocont1" id="videocont1">
+                            <video autoplay="true" muted="true" loop="true" playsinline="" src="assets/video/instalaciones.mp4"></video>
+                        </div>
 
+                    <!--
                         <div class="imag2">
 
                         </div>
+                    -->
 
                     </div>
 
@@ -302,9 +324,15 @@ include_once("includes/constantes.inc.php");
 
 
                 </div>
+                
+               
                 <div class="col-lg-4 imagresp">
-                    <img src="assets/images/services.jpg" alt="" style="width: 100%;">
+                     <!--<img src="assets/images/services.jpg" alt="" style="width: 100%;">-->
+                     <div class="videocont1" id="videocont2">
+                        <video autoplay="true" muted="true" loop="true" playsinline="" src="assets/video/fauna.mp4"></video>
+                    </div>
                 </div>
+
             </div>
         </div>
 
@@ -419,7 +447,10 @@ include_once("includes/constantes.inc.php");
 
             })
 
+            /* VIDEOS */
+            let altoImag1 = $("#imag1").height();
 
+            $(".videocont1").height(altoImag1);
 
 
         });

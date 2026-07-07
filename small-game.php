@@ -152,7 +152,7 @@ include_once("includes/constantes.inc.php");
 
             <div class="row">
                 <div class="col-md-4">
-                    <img src="assets/images/small-game/imag01.jpg" alt="" width="100%">
+                    <img src="assets/images/small-game/imag012.jpg" alt="" width="100%">
                 </div>
 
                 <div class="col-md-4">

@@ -481,8 +481,6 @@ include_once("includes/constantes.inc.php");
   </section>
   <!-- CONCIERGE SERVICES -->
 
-
-
   <!-- FOOTER -->
   <footer>
     <div class="container">
@@ -565,7 +563,6 @@ include_once("includes/constantes.inc.php");
         animateIn: 'fadeIn',
         dots: false,
       });
-
 
 
       $('.bts').click(function() {
